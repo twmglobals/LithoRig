@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use LithoRig, please cite it as below."
+type: software
+title: "LithoRig: an offline borehole log maker"
+version: "1.0.0"
+date-released: "2026-12-09"
+doi: 10.5281/zenodo.24984439
+authors:
+  - family-names: "Khan"
+    given-names: "Afzal"
+    orcid: "https://orcid.org/0000-0001-8844-122X"
+keywords:
+  - borehole log
+  - boring log
+  - geotechnical engineering
+  - site investigation
+  - standard penetration test
+  - soil description
+  - AGS
+  - engineering geology
+license: CC-BY-ND-4.0
+url: "https://doi.org/10.5281/zenodo.24984439"
+repository-code: "https://github.com/twmglobals/LithoRig"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24984439
+    description: "Concept DOI for all versions of LithoRig"
+  - type: doi
+    value: 10.5281/zenodo.24984440
+    description: "DOI of version 1.0.0"
